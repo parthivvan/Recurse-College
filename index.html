@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Rock Paper Scissors Game</h1>
+    
+    <!-- Player Name Input -->
+    <div id="player-form">
+        <input type="text" id="player-name" placeholder="Enter your name">
+        <button onclick="startGame()">Start Game</button>
+    </div>
+    
+    <!-- Game Section -->
+    <div id="game-section" style="display: none;">
+        <h2 id="welcome-text"></h2>
+        <p>Choose Rock, Paper, or Scissors:</p>
+        <button onclick="playGame('rock')">Rock</button>
+        <button onclick="playGame('paper')">Paper</button>
+        <button onclick="playGame('scissors')">Scissors</button>
+        <h3 id="result"></h3>
+        <h3 id="score">Score: 0</h3>
+    </div>
+
+    <!-- Leaderboard -->
+    <h2>Leaderboard</h2>
+    <ul id="leaderboard"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
